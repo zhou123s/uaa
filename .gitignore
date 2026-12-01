@@ -1,0 +1,3 @@
+# Project exclude paths
+/oa-service/target/
+/uaa-service/target/

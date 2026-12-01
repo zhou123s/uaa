@@ -1,0 +1,25 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: uaa-service
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/auth_nexus?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false
+    username: root
+    password: 123456
+  mybatis:
+    configuration:
+      map-underscore-to-camel-case: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 1
+  web:
+    error:
+      include-message: always
+sso:
+  session:
+    cookie-name: uaa_session
+    timeout: 1800
