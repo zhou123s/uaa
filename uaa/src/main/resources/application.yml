@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: uaa
+  datasource:
+    url: jdbc:mysql://localhost:3306/uaa?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 123456
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+
+uaa:
+  session: uaa_session
+  jwt:
+    secret: "i/muwY94slt9VG98iiezy7BjHCzXjy8I7u8Oei6Oj1Aea99Nla6uxqL+APeK4Ogf"
+    access-expire-seconds: 3600
+    refresh-expire-seconds: 604800

@@ -1,0 +1,24 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: oa
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 1
+
+
+oa:
+  session: oa_session
+  client-id: oa-client
+  redirect-uri: http://localhost:8081/api/auth/callback
+  client-secret: oa-secret
+uaa:
+  authorize-url: http://localhost:8080/oauth2/authorize
+  token-url: http://localhost:8080/oauth2/token
+  userinfo-uri: http://localhost:8080/userinfo
+  refresh-url: http://localhost:8080/oauth2/refresh
