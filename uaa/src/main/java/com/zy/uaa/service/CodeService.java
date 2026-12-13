@@ -1,6 +1,5 @@
 package com.zy.uaa.service;
 
-import com.zy.uaa.entity.LoginUser;
 import com.zy.uaa.entity.OauthCode;
 import com.zy.uaa.mapper.OauthCodeMapper;
 import lombok.RequiredArgsConstructor;

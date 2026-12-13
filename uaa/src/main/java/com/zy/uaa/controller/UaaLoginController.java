@@ -2,14 +2,10 @@ package com.zy.uaa.controller;
 
 import com.zy.uaa.entity.LoginRequest;
 import com.zy.uaa.entity.LoginUser;
-import com.zy.uaa.entity.OauthCode;
-import com.zy.uaa.mapper.OauthCodeMapper;
 import com.zy.uaa.service.CodeService;
 import jakarta.servlet.http.Cookie;
-import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.RequiredArgsConstructor;
-import org.apache.ibatis.javassist.NotFoundException;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.http.HttpStatus;
@@ -44,7 +40,7 @@ public class UaaLoginController {
                                      @RequestParam("redirectUri") String redirectUri,
                                      @RequestParam(name = "responseType", required = false) String responseType,
                                      @RequestBody LoginRequest request,
-                                     HttpServletResponse response) throws IOException {
+                                     HttpServletResponse response) {
 
         if (!"code".equals(responseType)) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "不是code格式");

@@ -161,8 +161,7 @@ public class UaaService {
 
     public Map<String, Object> refresh(Long userId,
                                        String grantType,
-                                       String refreshToken,
-                                       String clientId) throws NoSuchAlgorithmException {
+                                       String refreshToken) throws NoSuchAlgorithmException {
         if (grantType == null || !grantType.equals("refresh_token")) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "grant_type 不正确");
         }
