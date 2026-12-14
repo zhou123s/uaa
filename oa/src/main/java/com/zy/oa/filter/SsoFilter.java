@@ -73,7 +73,6 @@ public class SsoFilter extends OncePerRequestFilter {
             form.add("user_id", String.valueOf(map.get("user_id")));
             form.add("grant_type", "refresh_token");
             form.add("refresh_token", (String) map.get("refresh_token"));
-            form.add("client_id", clientId);
             Map<String, Object> result = RestClient.create().post()
                     .uri(refreshUrl)
                     .contentType(MediaType.APPLICATION_FORM_URLENCODED)

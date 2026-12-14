@@ -50,9 +50,8 @@ public class UaaController {
     @PostMapping("/oauth2/refresh")
     public Map<String, Object> refresh(@RequestParam("user_id") Long userId,
                                        @RequestParam("grant_type") String grantType,
-                                       @RequestParam("refresh_token") String refreshToken,
-                                       @RequestParam("client_id") String clientId) throws NoSuchAlgorithmException {
-        return uaaService.refresh(userId, grantType, refreshToken, clientId);
+                                       @RequestParam("refresh_token") String refreshToken) throws NoSuchAlgorithmException {
+        return uaaService.refresh(userId, grantType, refreshToken);
     }
 
 }
